@@ -1,0 +1,30 @@
+Car engine started.
+Vehicle: Lexus (2022)
+Type: Car | Doors: 4 | Fuel: Hybrid
+Car engine stopped.
+Driver: Alex Kim | License: DL-1001
+
+Car engine started.
+Vehicle: Mercedes-Benz (2023)
+Type: Car | Doors: 4 | Fuel: Gasoline
+Car engine stopped.
+Driver: Maya Lee | License: DL-1002
+
+Car engine started.
+Vehicle: BMW (2021)
+Type: Car | Doors: 4 | Fuel: Gasoline
+Car engine stopped.
+Driver: Alex Kim | License: DL-1001
+
+Motorcycle engine started.
+Vehicle: Honda (2021)
+Type: Motorcycle | Sidecar: false
+Motorcycle engine stopped.
+Driver: Maya Lee | License: DL-1002
+
+Truck engine started.
+Vehicle: Volvo (2020)
+Type: Truck | Capacity: 12.5 t | Axles: 3
+Truck engine stopped.
+Driver: Alex Kim | License: DL-1001
+
